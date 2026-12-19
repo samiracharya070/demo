@@ -1,0 +1,65 @@
+
+PROJECT: Student Performance Prediction
+
+DESCRIPTION:
+This project predicts student final examination scores
+using a Linear Regression machine learning algorithm.
+
+FILE DESCRIPTIONS:
+
+1. data.csv
+   Contains student information and examination scores.
+   It is the main dataset used by model.py.
+
+2. model.py
+   Contains data loading, model training, and prediction
+   functions.
+   It reads data.csv.
+
+3. main.py
+   Main application file.
+   Imports train_model and predict_score from model.py.
+
+4. test.py
+   Contains unit tests for the functions in model.py.
+   Imports load_data, train_model, and predict_score.
+
+5. notebook.ipynb
+   Jupyter Notebook for data exploration, model training,
+   and prediction.
+   Imports functions from model.py and reads data.csv.
+
+6. requirement.txt
+   Contains the external Python dependencies.
+
+7. note.txt
+   Contains project documentation and file descriptions.
+
+FILE RELATIONSHIPS:
+
+main.py --------> model.py --------> data.csv
+
+test.py --------> model.py --------> data.csv
+
+notebook.ipynb -> model.py --------> data.csv
+
+DEPENDENCIES:
+Python 3
+Pandas
+Scikit-learn
+NumPy
+Jupyter
+
+HOW TO RUN:
+
+1. Install dependencies:
+   pip install -r requirement.txt
+
+2. Run the application:
+   python main.py
+
+3. Run tests:
+   python -m unittest test.py
+
+4. Open notebook:
+   jupyter notebook notebook.ipynb
